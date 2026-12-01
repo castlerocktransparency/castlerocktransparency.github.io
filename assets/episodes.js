@@ -48,7 +48,14 @@ window.EPISODES = [
     date: "2026-11-28",
     url: "/part-6/",
     teaser: "The voters said no, a third recall petition restarts the clock, and hired petitioners set up outside the grocery store."
+  },
+  {
+    n: 7,
+    title: "The Pages, the Endorsement & the Trunk or Treat",
+    date: "2026-12-01",
+    url: "/part-7/",
+    teaser: "Two Facebook pages with no name on them, a smear one week before the election, and an “endorsement” that left out most of the council."
   }
 ];
 
-window.NEXT_EPISODE = { n: 7, label: "Coming soon" };
+window.NEXT_EPISODE = { n: 8, label: "Coming soon" };
