@@ -55,7 +55,14 @@ window.EPISODES = [
     date: "2026-12-01",
     url: "/part-7/",
     teaser: "Two Facebook pages with no name on them, a smear one week before the election, and an “endorsement” that left out most of the council."
+  },
+  {
+    n: 8,
+    title: "The Half-Block, the Two Hats & the Deflection",
+    date: "2026-12-05",
+    url: "/part-8/",
+    teaser: "Plot the Part 3 properties on a map and most of them connect. This story's answer to why the Design Review Board fight matters so much."
   }
 ];
 
-window.NEXT_EPISODE = { n: 8, label: "Coming soon" };
+window.NEXT_EPISODE = { n: 9, label: "Coming soon" };
